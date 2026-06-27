@@ -25,9 +25,10 @@
 
 .about-me p {
   font-size: 33px;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 36px;
   letter-spacing: 1px;
+  color: #ccc;
 }
 
 @media only screen and (min-width: 600px) {
